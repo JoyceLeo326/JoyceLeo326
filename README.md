@@ -16,7 +16,7 @@
         I'm <b>Jiarui Liu (Joyce)</b>, a <b>Research Assistant at Peking University (PKU RA)</b> and full-stack AI systems builder focused on turning complex AI research and agentic workflows into <b>auditable, local-first, interactive products</b>.
       </p>
       <p>
-        My work spans <b>AI Agent Security &amp; MCP Governance</b>, <b>Adversarial Agent Evaluation</b>, <b>Local-First Search &amp; LLM Context Compression</b>, <b>Affective Computing &amp; Multimodal Workflows</b>, and rapid international hackathon prototypes.
+        My work spans <b>AI Agent Security &amp; MCP Governance</b>, <b>Adversarial Agent Evaluation</b>, <b>Local-First Search &amp; LLM Context Compression</b>, <b>Affective Computing &amp; Multimodal Workflows</b>, and rapid full-stack AI prototypes.
       </p>
       <p>
         <a href="mailto:jrleo326@gmail.com"><img src="https://img.shields.io/badge/Email-jrleo326%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -36,7 +36,7 @@
 
 ## 🚀 Flagship Open-Source Systems & Live Playgrounds
 
-> Re-engineered and transformed from top global open-source & hackathon paradigms with deterministic engines, automated test suites, and zero-install live web demos.
+> Independently architected and transformed from leading open-source systems paradigms with deterministic cores, automated test suites, and zero-install live web demos.
 
 | Project | Domain & Highlights | Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
@@ -48,17 +48,17 @@
 
 ---
 
-## 🏆 Global Hackathons & Applied AI Product Lab
+## 🧩 Applied AI Systems & Product Lab
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ International Hackathon Builds</h4>
+      <h4>⚡ Real-Time &amp; Domain AI Systems</h4>
       <ul>
-        <li><b><a href="https://github.com/JoyceLeo326/stratforge-c9">StratForge C9</a></b> — Real-time VALORANT &amp; LoL draft-to-economy tactical copilot (<i>Cloud9 × JetBrains Hackathon</i>) · <a href="https://joyceleo326.github.io/stratforge-c9/">Live ↗</a></li>
-        <li><b><a href="https://github.com/JoyceLeo326/civicmesh-open-agentic-web">CivicMesh</a></b> — Browser-native Open Agentic Web campus &amp; climate hub (<i>Cognizant AI Lab × MIT Media Lab NANDA</i>) · <a href="https://joyceleo326.github.io/civicmesh-open-agentic-web/">Live ↗</a></li>
-        <li><b><a href="https://github.com/JoyceLeo326/contextpulse-forge-codegeist2026">ContextPulse Forge</a></b> — Deterministic Jira &amp; Confluence engineering governance copilot on Atlassian Forge + Rovo (<i>Codegeist 2026</i>)</li>
-        <li><b><a href="https://github.com/JoyceLeo326/relaycare-voiceguard-twilio">RelayCare VoiceGuard</a></b> — Sub-400ms barge-in, signature-verified dual-transport Voice AI prototype (<i>Twilio ConversationRelay</i>)</li>
+        <li><b><a href="https://github.com/JoyceLeo326/stratforge-tactical-copilot">StratForge Tactical Copilot</a></b> — Real-time VALORANT &amp; LoL draft-to-economy tactical analytics engine and command dashboard · <a href="https://joyceleo326.github.io/stratforge-tactical-copilot/">Live ↗</a></li>
+        <li><b><a href="https://github.com/JoyceLeo326/civicmesh-open-agentic-web">CivicMesh</a></b> — 100% static browser-native Open Agentic Web campus &amp; climate hub · <a href="https://joyceleo326.github.io/civicmesh-open-agentic-web/">Live ↗</a></li>
+        <li><b><a href="https://github.com/JoyceLeo326/contextpulse-forge-copilot">ContextPulse Forge</a></b> — Deterministic Jira &amp; Confluence engineering governance &amp; incident-readiness copilot on Atlassian Forge + Rovo</li>
+        <li><b><a href="https://github.com/JoyceLeo326/relaycare-voiceguard-twilio">RelayCare VoiceGuard</a></b> — Sub-400ms barge-in, signature-verified dual-transport Voice AI prototype (Twilio ConversationRelay + fallback)</li>
         <li><b><a href="https://github.com/JoyceLeo326/life-science-challenge-tmc1-2026">TMC1 Virtual Screening</a></b> — Reproducible computational life-science screening research workspace</li>
       </ul>
     </td>
@@ -89,5 +89,5 @@
 ---
 
 <p align="center">
-  <i>Open to research collaborations, AI agent engineering, and hackathon teaming — reach me at <a href="mailto:jrleo326@gmail.com">jrleo326@gmail.com</a>.</i>
+  <i>Open to research collaborations, AI agent engineering, and open-source product building — reach me at <a href="mailto:jrleo326@gmail.com">jrleo326@gmail.com</a>.</i>
 </p>
