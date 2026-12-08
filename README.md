@@ -69,7 +69,7 @@
         <li><b><a href="https://github.com/JoyceLeo326/zuocheng-ai-workflow">ZuoCheng AI Workflow</a></b> ★2 — Turns ambiguous student briefs into verifiable, step-by-step deliverables · <a href="https://joyceleo326.github.io/zuocheng-ai-workflow/">Live ↗</a></li>
         <li><b><a href="https://github.com/JoyceLeo326/translation-tech-agent-gui">YISHU (译述) Agent GUI</a></b> — Desktop PySide6/Python localization workbench with terminology verification</li>
         <li><b><a href="https://github.com/JoyceLeo326/literature-workbench">WenJing Literature Workbench</a></b> — Connects scattered papers, judgments, and field notes into traceable research outputs</li>
-        <li><b><a href="https://github.com/JoyceLeo326/misunderstanding-museum">Misunderstanding Museum (误会博物馆 v6.0)</a></b> — Local-first interactive pragmatics museum &amp; V1→V2 auditable reconciliation studio with 24 diptych artworks &amp; Canvas plaque export · <a href="https://joyceleo326.github.io/misunderstanding-museum/">Live ↗</a></li>
+        <li><b><a href="https://github.com/JoyceLeo326/misunderstanding-museum">Misunderstanding Museum (误会博物馆 v7.0)</a></b> — Gallery-edition local-first interactive pragmatics museum with 24 full-bleed 3:2 diptych plates, dynamic 12-exhibit Context Lab, V1→V2 auditable reconciliation studio &amp; Canvas plaque PNG export · <a href="https://joyceleo326.github.io/misunderstanding-museum/">Live ↗</a></li>
         <li><b><a href="https://github.com/JoyceLeo326/joyce-product-lab">Joyce Product Lab</a></b> — Interactive catalog of human-centered AI product experiments · <a href="https://joyceleo326.github.io/joyce-product-lab/">Live ↗</a></li>
       </ul>
     </td>
