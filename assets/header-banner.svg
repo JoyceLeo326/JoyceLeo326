@@ -55,9 +55,9 @@
   <text x="52" y="112" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">Jiarui Liu <tspan fill="url(#accent)" font-weight="700">(Joyce)</tspan></text>
 
   <!-- Research Tagline -->
-  <text x="52" y="150" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.2" font-weight="400">Frontier LLM Inference · RLVR Reasoning · Mechanistic Interpretability · Rectified Flow</text>
+  <text x="52" y="150" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.0" font-weight="400">LLM Inference · Sparse MoE · RLVR Reasoning · MechInterp · Rectified Flow</text>
 
   <!-- Accent Rule + Stack -->
-  <rect x="52" y="172" width="185" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="252" y="178" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">FlashMLA &amp; KV-Quant · Dr. GRPO / DAPO / GFPO · SAE Circuits · OT-CFM &amp; 2-Reflow</text>
+  <rect x="52" y="172" width="160" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="226" y="178" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.6">FlashMLA · DeepSeekMoE / Aux-Free · Dr. GRPO / DAPO · SAE Circuits · OT-CFM &amp; Shortcut</text>
 </svg>
