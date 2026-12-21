@@ -46,53 +46,6 @@
 | **[mechinterp-sae-atlas](https://github.com/JoyceLeo326/mechinterp-sae-atlas)** `v2.0`<br/>[![CI](https://github.com/JoyceLeo326/mechinterp-sae-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/JoyceLeo326/mechinterp-sae-atlas/actions/workflows/ci.yml) | **Superposition Polytopes, `L1` / `TopK` / `JumpReLU` SAEs, Causal Steering & 2-Layer Feature Circuits** — Analytically verified (`gradcheck < 1.8e-7`) dictionary learning recovering **`24/24`** monosemantic concepts (**MMCS `0.9959`**, **`4.79×`** purity, **`14.59×`** causal steering selectivity), plus **2-layer L1→L2 Jacobian circuit attribution & mean-ablation path patching** (Top 25% edges recover **`R² = 0.9386`** vs Random `0.1662`; Top 40% **`R² = 0.9886`**) and dictionary-width feature splitting (`n = 16..72`). | `34/34` Tests<br/>`3/3` GradChecks<br/>4 × 300-DPI Figs | [**Launch SAE & Circuits Atlas ↗**](https://joyceleo326.github.io/mechinterp-sae-atlas/) |
 | **[rectified-flow-dit-lab](https://github.com/JoyceLeo326/rectified-flow-dit-lab)** `v2.0`<br/>[![CI](https://github.com/JoyceLeo326/rectified-flow-dit-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/JoyceLeo326/rectified-flow-dit-lab/actions/workflows/ci.yml) | **Flow Matching, Hungarian `OT-CFM`, `2-Reflow`, Exact 2D-JVP CNF Density & One-Step Shortcut Distillation** — Exhaustive **4,396-scalar** analytical `gradcheck < 4.21e-6`: 2-Reflow cuts ODE curvature **`-99.97%`** (`PLR 1.0000×`) & unlocks **`1-Step Euler SWD = 0.129`** (`-92.0%` vs I-CFM); Exact RK4-32 CNF JVP divergence conserves mass **`0.998–0.999`**; online **ICLR '25 Shortcut Model** achieves **`NFE=1 SWD = 0.132`** (`-91.8%`, zero offline reflow) alongside full CFG Pareto (`w = 1.0..6.0`). | `40/40` Tests<br/>`4,396`-Scalar Check<br/>4 × 300-DPI Figs | [**Launch Rectified Flow Studio ↗**](https://joyceleo326.github.io/rectified-flow-dit-lab/) |
 
----
-
-## 📊 Selected Experimental Highlights (300-DPI Publication Figures)
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/JoyceLeo326/deepseek-mla-kv-lab">
-        <img src="./assets/previews/mla_flash_adaptive.png" alt="FlashMLA Constant SRAM & Layer-Adaptive KV Bit Budgeting" width="100%" />
-      </a>
-      <br />
-      <sub><b>deepseek-mla-kv-lab v2.0</b> · FlashMLA Constant 233 KB SRAM &amp; 16-Layer Adaptive KV Budgeting (<a href="https://joyceleo326.github.io/deepseek-mla-kv-lab/">Live Lab ↗</a>)</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/JoyceLeo326/sparse-moe-routing-lab">
-        <img src="./assets/previews/moe_collapse_bias.png" alt="DeepSeek-V3 Aux-Loss-Free Dynamic Bias vs Switch Aux-Loss Routing" width="100%" />
-      </a>
-      <br />
-      <sub><b>sparse-moe-routing-lab v1.0</b> · Aux-Loss-Free Dynamic Bias Eliminates Routing Collapse (<a href="https://joyceleo326.github.io/sparse-moe-routing-lab/">Live Lab ↗</a>)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/JoyceLeo326/rlvr-grpo-reasoner">
-        <img src="./assets/previews/rlvr_dapo_entropy.png" alt="Dr. GRPO Entropy Retention & DAPO Dynamic Sampling" width="100%" />
-      </a>
-      <br />
-      <sub><b>rlvr-grpo-reasoner v2.0</b> · Dr. GRPO Entropy Retention &amp; DAPO 99.1% Effective Gradient Groups (<a href="https://joyceleo326.github.io/rlvr-grpo-reasoner/">Live Lab ↗</a>)</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/JoyceLeo326/rectified-flow-dit-lab">
-        <img src="./assets/previews/flow_cnf_shortcut.png" alt="Exact CNF 2D-JVP Log-Density & One-Step Shortcut Distillation" width="100%" />
-      </a>
-      <br />
-      <sub><b>rectified-flow-dit-lab v2.0</b> · Exact 2D-JVP CNF Density &amp; Online Shortcut Self-Consistency (<a href="https://joyceleo326.github.io/rectified-flow-dit-lab/">Live Lab ↗</a>)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/JoyceLeo326/mechinterp-sae-atlas">
-        <img src="./assets/previews/sae_circuits_split.png" alt="2-Layer L1-to-L2 Causal Feature Circuits & Dictionary-Width Splitting" width="76%" />
-      </a>
-      <br />
-      <sub><b>mechinterp-sae-atlas v2.0</b> · 2-Layer L1→L2 Causal Feature Circuit Path Patching &amp; Dictionary-Width Splitting (<a href="https://joyceleo326.github.io/mechinterp-sae-atlas/">Live Lab ↗</a>)</sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
